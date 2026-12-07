@@ -1,16 +1,19 @@
-## Hi there 👋
+# Pedro Victor
 
-<!--
-**pvictor728/pvictor728** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor de Software na **DNA GTx Brazil** e Mestre em Bioinformática pela **UFRN** (2026).
 
-Here are some ideas to get you started:
+Trabalho com genômica aplicada à saúde: pipelines para cálculo de **escores de risco poligênico (PRS)** e geração de relatórios genéticos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🧬 Bioinformática, genética estatística e PRS
+- 🛠️ Python, R, SQL/DuckDB, Bash, LaTeX
+- 📍 Natal, RN, Brasil
+
+## Dissertação de mestrado
+
+**Da curadoria de dados à geração de relatórios de risco: um pipeline para escores de risco poligênico** (UFRN, 2026)
+[Repositório Institucional da UFRN](https://repositorio.ufrn.br/handle/123456789/71175)
+
+## Links
+
+- [LinkedIn](https://www.linkedin.com/in/pedro-victor-0b90b0245)
+- [Currículo Lattes](http://lattes.cnpq.br/0302725860632776)
