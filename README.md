@@ -6,7 +6,13 @@ Trabalho com genômica aplicada à saúde: pipelines para cálculo de **escores 
 
 - 🧬 Bioinformática, genética estatística e PRS
 - 🛠️ Python, R, SQL/DuckDB, Bash, LaTeX
+- 🌐 Web: FastAPI, Spring Boot, Angular, React, Next.js, TypeScript, PostgreSQL, Docker
 - 📍 Natal, RN, Brasil
+
+## Projetos
+
+- **[Simulador de renda fixa](https://github.com/pvictor728/simulador-renda-fixa):** compara poupança, CDB, LCI/LCA e Tesouro Direto com dados do Banco Central e do Tesouro Nacional. Python, FastAPI, Next.js e PostgreSQL, publicado na Vercel, no Render e no Supabase. [Ver no ar](https://simulador-renda-fixa-nine.vercel.app)
+- **[Loja](https://github.com/pvictor728/loja):** loja com API em Java e Spring Boot, tela em Angular e PostgreSQL.
 
 ## Dissertação de mestrado
 
